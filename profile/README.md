@@ -3,7 +3,7 @@ reports move through the systems that depend on them, and how AI agents can moni
 explain and triage that change without hallucinating. Our work combines software
 engineering, cyber-physical systems and the Internet of Things.
 
-**Lab site:** https://se4cps.github.io/lab/research · **Platform:** https://releasetrain.io
+**Platform:** https://releasetrain.io
 
 ## Research areas
 
@@ -46,8 +46,6 @@ service at [releasetrain.io](https://releasetrain.io).
 - AniLarm: AI for Small Animal Detection Under Cars Using Thermal Camera. IEEE Conference on Artificial Intelligence (CAI), 2025, pp. 741–746.
 - Securing IoT Edge Devices: Applying NIST IR 8259A to a Realtime Animal Detection System. NDSS Workshop on Security and Privacy in Standardized IoT (SDIoTSec), 2025.
 - IoT Software Updates: User Perspectives in the Context of NIST IR 8259A. NDSS SDIoTSec, 2025.
-
-The full list, with papers, slides, posters and data, is on the [lab site](https://se4cps.github.io/lab/research/).
 
 ## Working with us
 
