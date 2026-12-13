@@ -3,8 +3,6 @@ reports move through the systems that depend on them, and how AI agents can moni
 explain and triage that change without hallucinating. Our work combines software
 engineering, cyber-physical systems and the Internet of Things.
 
-**Platform:** https://releasetrain.io
-
 ## Research areas
 
 - Agentic software engineering: multi-agent retrieval-augmented pipelines for software-update questions
@@ -18,8 +16,7 @@ engineering, cyber-physical systems and the Internet of Things.
 
 An open-source framework that tracks software updates, CVEs and community discussion
 signals across ecosystems and exposes them through a public API, a live dashboard and
-an agentic question-answering pipeline. It is both a research instrument and a running
-service at [releasetrain.io](https://releasetrain.io).
+an agentic question-answering pipeline.
 
 | Repository | What it is |
 |---|---|
