@@ -3,8 +3,6 @@ reports move through the systems that depend on them, and how AI agents can moni
 explain and triage that change without hallucinating. Our work combines software
 engineering, cyber-physical systems and the Internet of Things.
 
-**Lab site:** https://se4cps.github.io/lab/research · **Platform:** https://releasetrain.io
-
 ## Research areas
 
 - Agentic software engineering: multi-agent retrieval-augmented pipelines for software-update questions
@@ -18,8 +16,7 @@ engineering, cyber-physical systems and the Internet of Things.
 
 An open-source framework that tracks software updates, CVEs and community discussion
 signals across ecosystems and exposes them through a public API, a live dashboard and
-an agentic question-answering pipeline. It is both a research instrument and a running
-service at [releasetrain.io](https://releasetrain.io).
+an agentic question-answering pipeline.
 
 | Repository | What it is |
 |---|---|
@@ -47,11 +44,6 @@ service at [releasetrain.io](https://releasetrain.io).
 - Securing IoT Edge Devices: Applying NIST IR 8259A to a Realtime Animal Detection System. NDSS Workshop on Security and Privacy in Standardized IoT (SDIoTSec), 2025.
 - IoT Software Updates: User Perspectives in the Context of NIST IR 8259A. NDSS SDIoTSec, 2025.
 
-The full list, with papers, slides, posters and data, is on the [lab site](https://se4cps.github.io/lab/research/).
-
 ## Working with us
 
-Students at the University of the Pacific who want to work on releasetrain, IoT or
-agentic software engineering: email sei40e@gmail.com with the project you are
-interested in and the courses you have taken. Issues and pull requests on any
-repository are welcome.
+Issues and pull requests on any repository are welcome.
